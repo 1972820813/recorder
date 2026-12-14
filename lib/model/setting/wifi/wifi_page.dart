@@ -31,8 +31,9 @@ class WifiPage extends GetView<WifiPageController> {
                         // Get.snackbar(controller.wifiList[position].ssid,
                         //     controller.wifiList[position].bssid,
                         //     backgroundColor: DoColors.white85);
+                        var point = controller.wifiList[position];
                         print(
-                            "点击了  $position   ssid:${controller.wifiList[position].ssid}     bssid:${controller.wifiList[position].bssid}");
+                            "点击了:$position,ssid:${point.ssid},bssid:${point.bssid}");
                       },
                       child: Container(
                         margin: const EdgeInsets.fromLTRB(10, 6, 10, 6),

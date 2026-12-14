@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'package:project_recorder/util/app_colors.dart';
-
 import 'tool_page_controller.dart';
 
 class ToolPage extends GetView<ToolPageController> {
@@ -12,11 +11,11 @@ class ToolPage extends GetView<ToolPageController> {
   @override
   Widget build(BuildContext context) {
     // TODO: implement build
-    return const Center(
-      child: Text(
-        "工具",
-        style: TextStyle(color: DoColors.customColor),
-      ),
+    return GridView.count(
+      crossAxisCount: 2,
+      crossAxisSpacing: 10.w,
+      padding: EdgeInsets.all(10.w),
+      children: [],
     );
   }
 }

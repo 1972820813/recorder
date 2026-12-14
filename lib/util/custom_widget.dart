@@ -93,3 +93,17 @@ Widget commonImage(String name, {double? width, double? height}) {
 Widget commonSizedBox({double? width, double? height}) {
   return SizedBox(width: width, height: height);
 }
+
+Widget commonToolTip(String message,
+    {Color? color,
+    double? fontSize,
+    TextDecoration? decoration,
+    Color? decorationColor}) {
+  return Tooltip(
+    child: commonText(message,
+        color: color,
+        fontSize: fontSize,
+        decoration: decoration,
+        decorationColor: decorationColor),
+  );
+}

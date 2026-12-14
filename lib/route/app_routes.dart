@@ -28,7 +28,6 @@ import 'package:project_recorder/model/setting/wifi/wifi_page_binding.dart';
 import 'package:project_recorder/model/tool/tool_page.dart';
 import 'package:project_recorder/model/webView/cumstom_web_view.dart';
 
-
 var routes = [
   GetPage(
       name: MainPage.routeName,
@@ -90,9 +89,7 @@ var routes = [
       name: UserInfoPage.routeName,
       page: () => const UserInfoPage(),
       binding: UserInfoBinding()),
-  GetPage(
-      name: CustomWebView.routeName,
-      page: () => const CustomWebView()),
+  GetPage(name: CustomWebView.routeName, page: () => const CustomWebView()),
   GetPage(
       name: WifiPage.routeName,
       page: () => const WifiPage(),

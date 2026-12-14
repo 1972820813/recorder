@@ -89,8 +89,7 @@ class HomeChildPage extends GetView<HomeChildPageController> {
                 break;
             }
 
-            Get.toNamed(LanguagePage.routeName,
-                arguments: {ConstantUtil.recordMode: mode});
+            Get.toNamed(LanguagePage.routeName, arguments: {ConstantUtil.recordMode: mode});
           }),
         )
       ],

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
 import 'package:project_recorder/util/app_colors.dart';
 
@@ -19,6 +20,7 @@ class SchemaDetailsPage extends GetView<SchemaDetailsPageController> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              commonSizedBox(height: 40),
               customBar(controller.pageTitle.value),
               _contentView(controller.modeIntroduction.value,
                   controller.modeContent1.value),
